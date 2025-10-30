@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta http-equiv="Content-Type" charset="UTF-8">
+        <meta name="viewport" content="width = device-width, initial-scale = 1.0">
+        <title>Blog Preview Card</title>
+        <style>
+            body{
+                margin:0;
+                padding:0;
+                background-color: hsl(47, 88%, 63%);
+                display:flex;
+                align-items:center;
+                align-self: center;
+                justify-content:center;
+                height:100vh;
+                font-family: Arial, Helvetica, sans-serif;
+
+            }
+
+            .card{
+                background-color: hsl(0, 0%, 100%);
+                width: 370px;
+                display:flex;
+                flex-direction: column;
+                align-items: left;
+                padding-top:20px;
+                padding-left:20px;
+                padding-right:20px;
+                padding-bottom: 20px;
+                border:1px solid black;
+                border-radius:15px;
+                box-shadow: 5px 5px 0px black;
+            }
+
+            .main-image{
+                border-radius:10px;
+            }
+
+            .status{
+                background-color:hsl(47, 88%, 63%);
+                width:fit-content;
+                padding:5px 9px 5px 9px;
+                border-radius:6px;
+                font-weight: 600;
+            }
+
+            h2{
+                color: hsl(0, 0%, 7%);
+            }
+
+            .card-text{
+                color:hsl(0, 0%, 42%);
+            }
+
+            .footer{
+                display:flex;
+                align-content: center;
+            }
+
+            .profile-photo{
+                width:30px;
+                height:30px;
+                margin-right:10px;
+                margin-top: 9px;
+            }
+
+            .name{
+                color:hsl(0, 0%, 7%);
+                font-weight:bold;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <div class="card">
+
+            <img class="main-image" src="C:\Users\oluwa\Desktop\David Kayode\Frontend Mentor Projects\Blog Preview Card\assets\images\illustration-article.svg" alt="image-card">
+            
+            <p class="status">Learning</p>
+            
+            <p>Published 30 Oct 2025</p>
+           
+            <h2>HTML & CSS foundations</h2>
+           
+            <p class="card-text">These languages are the backbone of every <br>website, defining struture, content and <br>presentation</p>
+            
+            <div class="footer">
+                
+                <img class="profile-photo" src="C:\Users\oluwa\Desktop\David Kayode\Frontend Mentor Projects\Blog Preview Card\assets\images\image-avatar.webp" alt="avatar">
+                
+                <p class="name">Greg Hooper</p>
+            
+            </div>
+        </div>
+    </body>
+</html>
